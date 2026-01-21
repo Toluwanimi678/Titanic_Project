@@ -1,0 +1,6 @@
+Name: Toluwanimi Aladejebi
+Matric Number: 22CG031834
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Pickle
+Live URL:
+GitHub Repository Link: 
