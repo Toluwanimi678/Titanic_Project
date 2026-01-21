@@ -2,5 +2,5 @@ Name: Toluwanimi Aladejebi
 Matric Number: 22CG031834
 Machine Learning Algorithm Used: Logistic Regression
 Model Persistence Method Used: Pickle
-Live URL:
-GitHub Repository Link: 
+Live URL: https://titanic-project-a2j7.onrender.com
+GitHub Repository Link: https://github.com/Toluwanimi678/Titanic_Project.git
